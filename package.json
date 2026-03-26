@@ -51,8 +51,8 @@
     "fast-glob": "^3.3.1",
     "globals": "^13.23.0",
     "husky": "^8.0.3",
-    "lint-staged": "^14.0.1",
-    "nx": "^16.9.1",
+    "lint-staged": "^16.4.0",
+    "nx": "^22.6.1",
     "patch-package": "^8.0.0",
     "prettier": "^3.0.3",
     "rimraf": "^3.0.2",
@@ -70,6 +70,6 @@
   },
   "dependencies": {
     "date-fns": "^2.30.0",
-    "esbuild": "^0.17.12"
+    "esbuild": "^0.25.0"
   }
 }
